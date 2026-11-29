@@ -1,0 +1,27 @@
+name: AI Store Kit — tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "31-ai-store-kit/**"
+      - ".github/workflows/ai-store-kit.yml"
+  pull_request:
+    paths:
+      - "31-ai-store-kit/**"
+      - ".github/workflows/ai-store-kit.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 31-ai-store-kit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: pip install pydantic pytest
+      - run: pytest -q
+      - run: python -m storekit build example/store.json -o dist

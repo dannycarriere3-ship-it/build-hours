@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>__TITLE__</title>
+  <meta name="description" content="__DESCRIPTION__">
+  <meta property="og:title" content="__TITLE__">
+  <meta property="og:description" content="__DESCRIPTION__">
+  <meta name="theme-color" content="__ACCENT__">
+  <link rel="stylesheet" href="styles.css">
+  <style>:root { --accent: __ACCENT__; }</style>
+</head>
+<body>
+  <a class="skip" href="#buy">Skip to buy</a>
+
+  <div class="announce" id="announce"></div>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <span class="logo" id="logo"></span>
+      <nav aria-label="Page sections">
+        <a href="#benefits">Why it works</a>
+        <a href="#details">Details</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div class="gallery">
+        <div class="main-image" id="main-image"></div>
+        <div class="thumbs" id="thumbs" role="list"></div>
+      </div>
+
+      <div class="buybox" id="buy">
+        <p class="eyebrow" id="tagline"></p>
+        <h1 id="headline"></h1>
+        <p class="sub" id="subheadline"></p>
+
+        <div class="price-row">
+          <span class="price" id="price"></span>
+          <s class="compare" id="compare"></s>
+          <span class="per-unit" id="per-unit"></span>
+        </div>
+
+        <fieldset class="bundles">
+          <legend>Choose your pack</legend>
+          <div id="bundles"></div>
+        </fieldset>
+
+        <button class="cta" id="cta" type="button">Buy now</button>
+        <p class="checkout-note" id="checkout-note" role="status" hidden></p>
+
+        <ul class="trust" id="trust"></ul>
+      </div>
+    </section>
+
+    <section class="band" id="benefits">
+      <div class="wrap">
+        <h2>Why people like it</h2>
+        <div class="benefits" id="benefit-list"></div>
+      </div>
+    </section>
+
+    <section class="wrap steps-section">
+      <h2>How it works</h2>
+      <ol class="steps" id="steps"></ol>
+    </section>
+
+    <section class="wrap details" id="details">
+      <div id="specs-block">
+        <h2>Specs</h2>
+        <dl class="specs" id="specs"></dl>
+      </div>
+      <div id="box-block">
+        <h2>In the box</h2>
+        <ul class="box" id="box"></ul>
+      </div>
+    </section>
+
+    <section class="band" id="reviews" hidden>
+      <div class="wrap">
+        <h2>What customers say</h2>
+        <div class="reviews" id="review-list"></div>
+      </div>
+    </section>
+
+    <section class="wrap faq-section" id="faq">
+      <h2>Questions</h2>
+      <div class="faq" id="faq-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <span class="logo" id="footer-logo"></span>
+        <p id="footer-tagline"></p>
+      </div>
+      <div>
+        <h3>Policies</h3>
+        <ul id="policies"></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a id="support-link"></a></p>
+      </div>
+    </div>
+    <p class="wrap copyright" id="copyright"></p>
+  </footer>
+
+  <div class="sticky-buy" id="sticky-buy" aria-hidden="true">
+    <div>
+      <strong id="sticky-name"></strong>
+      <span id="sticky-price"></span>
+    </div>
+    <button class="cta small" id="sticky-cta" type="button" tabindex="-1">Buy now</button>
+  </div>
+
+  <script id="store-data" type="application/json">__STORE_JSON__</script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+{
+  "brand": "Duskwell",
+  "tagline": "Golden hour, any hour",
+  "accent_color": "#c2482a",
+  "currency": "USD",
+  "product_name": "Duskwell Sunset Lamp",
+  "headline": "Turn any wall into a warm sunset",
+  "subheadline": "A small lamp that throws a soft, sunset-colored glow across your bedroom or living room. Aim it, plug it into USB-C, and the room feels calmer in seconds.",
+  "price": 34.99,
+  "compare_at_price": 44.99,
+  "images": [],
+  "benefits": [
+    {
+      "title": "Warm light, not harsh light",
+      "body": "Sunset mode fills the wall with a soft orange glow, a gentler way to light the room in the evening than a ceiling bulb."
+    },
+    {
+      "title": "Aim it anywhere",
+      "body": "The head turns 180 degrees and tilts, so you can put the glow on a wall, a corner or the ceiling."
+    },
+    {
+      "title": "Make it yours",
+      "body": "Pick from 16 colors and 4 brightness levels with the remote, from a dim night glow to a bright accent light."
+    },
+    {
+      "title": "Plugs into what you have",
+      "body": "Runs on USB-C from a laptop, power bank or phone charger. The 1.5 m cable is in the box."
+    }
+  ],
+  "how_it_works": [
+    "Plug the USB-C cable into any USB power source.",
+    "Turn the head toward a wall or ceiling and pull the stem to the height you want.",
+    "Pick sunset mode or a color with the remote, then set the brightness."
+  ],
+  "specs": [
+    {
+      "label": "Height",
+      "value": "18–28 cm (adjustable)"
+    },
+    {
+      "label": "Power",
+      "value": "USB-C, 5 V"
+    },
+    {
+      "label": "Light",
+      "value": "10 W LED, 4 brightness levels"
+    },
+    {
+      "label": "Colors",
+      "value": "16 colors + sunset mode"
+    },
+    {
+      "label": "Body",
+      "value": "Aluminum"
+    }
+  ],
+  "in_the_box": [
+    "Sunset lamp",
+    "Remote (battery included)",
+    "1.5 m USB-C cable"
+  ],
+  "bundles": [
+    {
+      "id": "x1",
+      "label": "1 pack",
+      "quantity": 1,
+      "price": 34.99,
+      "badge": null,
+      "checkout_url": ""
+    },
+    {
+      "id": "x2",
+      "label": "2 pack",
+      "quantity": 2,
+      "price": 59.99,
+      "badge": "Save 14%",
+      "checkout_url": ""
+    },
+    {
+      "id": "x3",
+      "label": "3 pack",
+      "quantity": 3,
+      "price": 79.99,
+      "badge": "Best value · Save 24%",
+      "checkout_url": ""
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does shipping take?",
+      "a": "Orders arrive in 6–10 days. You get a tracking link by email as soon as it ships."
+    },
+    {
+      "q": "Can I return it?",
+      "a": "Yes. You have 30 days from delivery to return it. Email support and we'll send instructions."
+    },
+    {
+      "q": "What's in the box?",
+      "a": "The lamp, a remote with its battery already inside, and a 1.5 m USB-C cable. A wall plug is not included, but any USB phone charger works."
+    },
+    {
+      "q": "How big is the light on the wall?",
+      "a": "About 1 m across when the lamp is 2 m from the wall. Move it closer for a smaller, brighter circle."
+    },
+    {
+      "q": "Does it get hot?",
+      "a": "We don't list a surface temperature for this lamp. If you have a specific concern, email support before you order."
+    },
+    {
+      "q": "Can I use it without the remote?",
+      "a": "The colors and brightness are set with the remote, so keep it nearby. Contact support if you need a replacement."
+    }
+  ],
+  "reviews": [],
+  "policies": {
+    "shipping_days_min": 6,
+    "shipping_days_max": 10,
+    "returns_days": 30,
+    "support_email": "support@example.com"
+  },
+  "seo_title": "Duskwell Sunset Lamp | Warm Sunset Light for Any Room",
+  "seo_description": "A small USB-C lamp that projects a warm sunset glow on your wall. 16 colors, 4 brightness levels, rotating head. Ships in 6–10 days, 30-day returns."
+}

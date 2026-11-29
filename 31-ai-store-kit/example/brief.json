@@ -1,0 +1,39 @@
+{
+  "brand": "Duskwell",
+  "accent_color": "#c2482a",
+  "product_name": "Duskwell Sunset Lamp",
+  "what_it_does": "A small lamp that projects a warm sunset-colored circle of light onto a wall or ceiling.",
+  "audience": "People who want a calm, warm light in a bedroom or living room in the evening, and people looking for a gift under $40.",
+  "facts": [
+    "Projects a circle of light about 1 m wide at 2 m from the wall",
+    "Head rotates 180 degrees and tilts so you can aim it at a wall or ceiling",
+    "Powered by USB-C; a 1.5 m cable is included, no power adapter",
+    "16 colors plus a sunset mode, switched with the included remote",
+    "Brightness has 4 levels",
+    "Aluminum body, 28 cm tall when the stem is fully extended",
+    "Uses an LED rated at 10 W"
+  ],
+  "specs": [
+    {"label": "Height", "value": "18–28 cm (adjustable)"},
+    {"label": "Power", "value": "USB-C, 5 V"},
+    {"label": "Light", "value": "10 W LED, 4 brightness levels"},
+    {"label": "Colors", "value": "16 colors + sunset mode"},
+    {"label": "Body", "value": "Aluminum"}
+  ],
+  "in_the_box": ["Sunset lamp", "Remote (battery included)", "1.5 m USB-C cable"],
+  "price": 34.99,
+  "compare_at_price": 44.99,
+  "currency": "USD",
+  "bundles": [
+    {"quantity": 1, "price": 34.99, "checkout_url": ""},
+    {"quantity": 2, "price": 59.99, "checkout_url": ""},
+    {"quantity": 3, "price": 79.99, "checkout_url": ""}
+  ],
+  "policies": {
+    "shipping_days_min": 6,
+    "shipping_days_max": 10,
+    "returns_days": 30,
+    "support_email": "support@example.com"
+  },
+  "images": []
+}
