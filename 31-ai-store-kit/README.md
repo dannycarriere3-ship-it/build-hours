@@ -11,6 +11,12 @@ Tools for running a one-product store on organic short-form video, the way those
 | 4. Catch launch-blocking mistakes | `python -m storekit check store.json` | no |
 | 5. Build the storefront | `python -m storekit build store.json -o dist` | no |
 
+Shortcuts:
+
+- **`python -m storekit new mystore`** starts a project folder with a sample brief, a products sheet and an `images/` folder.
+- **`python -m storekit launch mystore/brief.json`** runs steps 2–5 in one go and writes `store.json`, `scripts.md` and a single-file `dist/index.html`.
+- **`python -m storekit build store.json --inline`** writes one self-contained `index.html` (CSS, JS and photos embedded) that you can upload anywhere.
+
 The storefront is one fast product page with a photo gallery, pack picker
 (1/2/3 pack with real savings math), benefits, steps, specs, FAQ, a sticky
 mobile buy bar, and dark mode. Checkout goes to a Stripe Payment Link or a
@@ -22,7 +28,7 @@ Shopify cart link that you paste in.
 cd 31-ai-store-kit
 pip install -e ".[ai,dev]"
 export ANTHROPIC_API_KEY=sk-ant-...   # only steps 2 and 3 need it
-pytest -q                             # 21 tests, no API calls
+pytest -q                             # 24 tests, no API calls
 ```
 
 Try it on the example product first:
@@ -32,6 +38,9 @@ python -m storekit score example/products.csv
 python -m storekit check example/store.json     # shows what's missing before launch
 python -m storekit build example/store.json -o dist && open dist/index.html
 ```
+
+Live demo of the example store: https://claude.ai/artifact/XgijxoSayFA7SUiVizrMFQ
+(private until you share it from the page's Share menu).
 
 ## The workflow
 

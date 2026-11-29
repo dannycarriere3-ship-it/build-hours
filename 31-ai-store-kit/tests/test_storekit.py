@@ -220,3 +220,41 @@ def test_scripts_markdown():
     assert isinstance(result, ScriptSet)
     md = scripts_markdown("Lamp", result)
     assert "Dark room / lamp off" in md and "#roomdecor" in md
+
+
+# ---------------------------------------------------------------- inline build, new, launch
+
+
+def test_inline_build_is_self_contained(tmp_path):
+    from storekit.build import build
+
+    (tmp_path / "img").mkdir()
+    (tmp_path / "img" / "a.png").write_bytes(b"\x89PNG\r\n\x1a\nfake")
+    s = store()
+    from storekit.models import Image
+    s.images = [Image(src="img/a.png", alt="lamp")]
+    page = build(s, tmp_path / "out", images_from=tmp_path, inline=True).read_text()
+    assert 'href="styles.css"' not in page and 'src="app.js"' not in page
+    assert "data:image/png;base64," in page
+    assert list((tmp_path / "out").iterdir()) == [tmp_path / "out" / "index.html"]
+
+
+def test_new_scaffolds_and_refuses_overwrite(tmp_path, capsys):
+    dest = tmp_path / "shop"
+    assert main(["new", str(dest)]) == 0
+    assert {p.name for p in dest.iterdir()} == {"brief.json", "products.csv", "images"}
+    assert main(["new", str(dest)]) == 2
+
+
+def test_launch_runs_whole_pipeline(tmp_path, monkeypatch, capsys):
+    dest = tmp_path / "shop"
+    main(["new", str(dest)])
+    script = {"scripts": [{"angle": "a", "hook": "h", "shots": [], "call_to_action": "c",
+                           "caption": "x", "hashtags": []}]}
+    replies = iter([copy_payload(), script])
+    monkeypatch.setattr(llm, "get_client", lambda: FakeClient(next(replies)))
+    code = main(["launch", str(dest / "brief.json"), "-n", "1"])
+    assert code == 1  # sample brief has no checkout links yet
+    assert (dest / "store.json").is_file() and (dest / "scripts.md").is_file()
+    assert (dest / "dist" / "index.html").is_file()
+    assert "ERROR" in capsys.readouterr().out
